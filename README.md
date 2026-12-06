@@ -14,7 +14,7 @@ My professional development focuses on hands-on training, independent projects, 
 
 ## Currently Studying
 
-- Cisco Networking Academy — Introduction to Cybersecurity
+- Cisco Networking Academy — Introduction to Cybersecurity (Complete)
 - IT and networking fundamentals
 - Cybersecurity foundations
 - TryHackMe Security Analyst learning roadmap
