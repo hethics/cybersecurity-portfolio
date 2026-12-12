@@ -2,20 +2,43 @@
 
 ## About Me
 
-I am developing practical expertise in information technology, cybersecurity, security engineering, cloud computing and artificial intelligence security.
+I am developing practical expertise in information
+technology, cybersecurity, security engineering,
+cloud computing and artificial intelligence security.
 
-My professional development focuses on hands-on training, independent projects, technical documentation, industry certifications and continuous learning.
+My professional development focuses on hands-on
+training, independent projects, technical documentation,
+industry certifications and continuous learning.
+
+## Portfolio Navigation
+
+| Section | Description |
+| --- | --- |
+| [Learning Roadmap](./01-learning-roadmap/README.md) | Professional development strategy |
+| [Technical Skills Matrix](./01-learning-roadmap/skills-matrix.md) | Technical competency assessment |
+| [Certifications](./02-certifications/README.md) | Education and digital credentials |
+| [TryHackMe](./03-training-platforms/tryhackme/README.md) | Cybersecurity training |
+| [Hack The Box](./03-training-platforms/hack-the-box/README.md) | Practical technical training |
+| [Learning Journal](./04-learning-journal/README.md) | Professional development records |
+| [Independent Home Lab](./05-home-lab/README.md) | Infrastructure and cybersecurity projects |
+| [Project Roadmap](./01-learning-roadmap/project-roadmap.md) | Planned independent projects |
 
 ## Career Objectives
 
-- Short-term: Security Analyst / SOC Analyst
-- Medium-term: Security Engineer / Cloud Security Engineer
-- Long-term: Cloud and AI Security Architect
+| Career Stage | Professional Objective |
+| --- | --- |
+| Short-Term | Security Analyst / SOC Analyst |
+| Medium-Term | Security Engineer |
+| Long-Term | Cloud Security Engineer |
+| Advanced | Cloud and AI Security Architect |
 
 ## Completed Education
 
 - Cisco Networking Academy — Introduction to Cybersecurity
 - Cisco digital badge earned through Credly
+- Hack The Box Academy — Intro To Academy
+
+[View Education and Credentials](./02-certifications/README.md)
 
 ## Currently Studying
 
@@ -26,21 +49,34 @@ My professional development focuses on hands-on training, independent projects, 
 - SOC Level 1
 - Junior Penetration Tester
 
-Primary objective: Security Analyst Level 1 (SAL1)
+Primary certification objective: Security Analyst
+Level 1 (SAL1).
 
 ### Hack The Box Academy
 
-- Junior Cybersecurity Analyst (CJCA) learning path
-- Introduction to Information Security
+- Junior Cybersecurity Analyst learning path
+- Introduction To Information Security
 - Networking and operating system fundamentals
 
-### Independent Technical Development
+Potential certification objective: CJCA.
 
-- IT infrastructure and networking
-- Linux and Windows operating systems
-- Cybersecurity fundamentals
-- Security operations and threat detection
-- Technical documentation and independent lab development
+## Technical Development Focus
+
+| Domain | Focus |
+| --- | --- |
+| IT Foundations | Hardware, software and troubleshooting |
+| Networking | TCP/IP, DNS, routing and network security |
+| Operating Systems | Windows and Linux |
+| Cybersecurity | Security controls, threats and vulnerabilities |
+| Security Operations | SIEM, incident response and threat detection |
+| Programming | Python, PowerShell and Bash |
+| Virtualization | Virtual infrastructure and system deployment |
+| Cloud Computing | Secure infrastructure and identity management |
+| Automation | Infrastructure and security automation |
+| AI Security | Secure AI applications and systems |
+
+These areas represent current and planned professional
+development rather than claims of advanced proficiency.
 
 ## Training Platforms
 
@@ -50,36 +86,68 @@ Primary objective: Security Analyst Level 1 (SAL1)
 | Hack The Box | hethics | Practical cybersecurity and technical skills |
 | Cisco Networking Academy | — | Networking and cybersecurity education |
 
-Training progress is documented through learning journals, technical notes, authorized laboratory exercises and independent projects.
+Training progress is documented through learning
+journals and technical development records.
 
 ## Planned Certifications
 
+### Primary Objectives
+
 - CompTIA Security+
 - TryHackMe Security Analyst Level 1 (SAL1)
+
+### Additional Certification Options
+
+- Hack The Box Junior Cybersecurity Analyst (CJCA)
+- Cisco CCNA
+- Linux+ or RHCSA
 - Azure Administrator Associate or AWS Solutions Architect Associate
+- Infrastructure automation certifications
 - Cloud security certifications
 - AI security certifications
-- CISSP and CCSP, subject to professional experience requirements
+- CISSP and CCSP, subject to experience requirements
 
-## Technical Learning Areas
+## Independent Projects
 
-| Domain | Focus |
-|---|---|
-| IT Foundations | Hardware, software and troubleshooting |
-| Networking | TCP/IP, DNS, routing and network security |
-| Operating Systems | Windows and Linux |
-| Cybersecurity | Security controls, threats and vulnerabilities |
-| Security Operations | SIEM, incident response and threat detection |
-| Programming | Python, PowerShell and Bash |
-| Cloud Computing | Secure infrastructure and identity management |
-| AI Security | Secure AI applications and systems |
+An independent cybersecurity home lab is currently
+in the planning stage.
 
-## Projects
+| Project | Status |
+| --- | --- |
+| [LAB-001 Virtual Lab Deployment](./05-home-lab/lab-001-virtual-lab-deployment/README.md) | Planned |
+| LAB-002 Linux System Administration | Planned |
+| LAB-003 Data Integrity and Cryptography | Planned |
+| LAB-004 Network Traffic Analysis | Planned |
+| LAB-005 Linux Server Hardening | Planned |
+| LAB-006 Windows Endpoint Administration | Planned |
+| LAB-008 Security Log Analysis | Planned |
+| LAB-009 SIEM Deployment and Monitoring | Planned |
+| LAB-010 SOC Incident Investigation | Planned |
 
-Independent technical projects will be added as they are completed, tested and documented.
+Completed projects will include implementation
+documentation, tested configurations, technical
+findings, security considerations and lessons learned.
+
+[View Complete Project Roadmap](./01-learning-roadmap/project-roadmap.md)
 
 ## Professional Standards
 
-All security assessments are conducted in authorized environments. Public documentation excludes credentials, sensitive information, restricted course content and certification examination materials.
+All security assessments are conducted in authorized
+environments.
 
-This portfolio represents my ongoing professional development and demonstrated technical abilities.
+Public documentation excludes credentials, sensitive
+information, restricted training content, challenge
+answers and certification examination materials.
+
+Technical competencies and accomplishments are recorded
+accurately and supported by verifiable evidence where
+available.
+
+## Professional Development Philosophy
+
+Learn. Practice. Test. Document. Demonstrate. Teach.
+
+---
+
+This portfolio represents my ongoing professional
+development and growing technical capabilities.
