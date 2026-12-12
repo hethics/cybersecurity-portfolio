@@ -34,11 +34,19 @@ industry certifications and continuous learning.
 
 ## Completed Education
 
-- Cisco Networking Academy — Introduction to Cybersecurity
-- Cisco digital badge earned through Credly
-- Hack The Box Academy — Intro To Academy
+## Completed Education and Digital Credentials
 
-[View Education and Credentials](./02-certifications/README.md)
+<a href="https://www.credly.com/badges/1304c105-5903-4fd5-97e2-3ea403cafb0f/public_url">
+  <img src="./02-certifications/introduction-to-cybersecurity.webp" width="140" alt="Cisco Introduction to Cybersecurity">
+</a>
+
+| Provider | Education or Credential | Status |
+| --- | --- | --- |
+| Cisco Networking Academy | [Introduction to Cybersecurity](https://www.credly.com/badges/1304c105-5903-4fd5-97e2-3ea403cafb0f/public_url) | Completed |
+| Hack The Box Academy | Intro To Academy | Completed |
+
+[View All Education and Credentials](./02-certifications/README.md)
+
 
 ## Currently Studying
 
