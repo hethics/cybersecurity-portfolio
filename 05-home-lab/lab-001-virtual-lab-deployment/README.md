@@ -7,7 +7,7 @@
 | Project ID | LAB-001 |
 | Category | IT Infrastructure |
 | Difficulty | Beginner |
-| Status | Planned |
+| Status | In Progress |
 | Implementation Date | Not Started |
 | Estimated Duration | 2–3 Hours |
 
@@ -31,11 +31,35 @@ training and future security monitoring projects.
 
 | Component | Specification |
 | --- | --- |
-| Host Computer | MacBook Pro |
-| Processor | Pending Assessment |
-| Memory | Pending Assessment |
-| Available Storage | Pending Assessment |
-| Operating System | Pending Assessment |
+| Host Computer | MacBook Pro 13-inch, 2022 |
+| Processor | Apple M2 |
+| CPU Architecture | ARM64 / AArch64 |
+| CPU Cores | 8 |
+| Unified Memory | 8 GB |
+| Available Storage | 124.13 GB at initial assessment |
+| Operating System | macOS Tahoe 26.5.1 |
+| Startup Disk | Macintosh HD |
+
+### Hardware Assessment
+
+The host supports native Apple Silicon virtualization.
+
+The available memory is suitable for running a single
+lightweight Linux virtual machine. Multiple concurrent
+virtual machines and resource-intensive security
+monitoring platforms will require further assessment.
+
+### Planned Resource Allocation
+
+| Resource | Allocation |
+| --- | --- |
+| Virtual CPUs | 2 |
+| Virtual Memory | 2 GB |
+| Virtual Storage | 30 GB |
+| Guest Operating System | Ubuntu Server 24.04 LTS ARM64 |
+| Hypervisor | UTM |
+| Virtualization Backend | Apple Virtualization |
+| Network Mode | Shared Network (NAT) |
 
 ## Proposed Technologies
 
@@ -47,7 +71,7 @@ training and future security monitoring projects.
 ## Implementation Checklist
 
 - [ ] Confirm host device is suitable for lab use.
-- [ ] Document host hardware specifications.
+- [x] Document host hardware specifications.
 - [ ] Verify operating system compatibility.
 - [ ] Install a compatible hypervisor.
 - [ ] Download Ubuntu Server.
