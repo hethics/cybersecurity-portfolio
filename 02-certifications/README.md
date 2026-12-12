@@ -14,13 +14,31 @@ professional development.
 
 ## Earned Digital Credentials
 
-### Cisco Introduction to Cybersecurity
+### Cisco — Introduction to Cybersecurity
 
-- Issuer: Cisco
-- Verification platform: Credly
-- Status: Earned
-- Public credential verification: Pending addition
+<a href="https://www.credly.com/badges/1304c105-5903-4fd5-97e2-3ea403cafb0f/public_url">
+  <img src="./introduction-to-cybersecurity.webp" width="180" alt="Cisco Introduction to Cybersecurity Badge">
+</a>
 
+| Credential Information | Details |
+| --- | --- |
+| Credential | Introduction to Cybersecurity |
+| Issuer | Cisco |
+| Training Provider | Cisco Networking Academy |
+| Credential Type | Digital Badge |
+| Verification Platform | Credly |
+| Status | Earned |
+
+### Knowledge Areas
+
+- Cybersecurity fundamentals
+- Cybersecurity threats and vulnerabilities
+- Data protection and privacy
+- Security principles and practices
+- Organizational cybersecurity
+- Cybersecurity career development
+
+[Verify Credential on Credly](https://www.credly.com/badges/1304c105-5903-4fd5-97e2-3ea403cafb0f/public_url)
 ## Primary Certification Objectives
 
 | Certification | Provider | Status |
