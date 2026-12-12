@@ -29,13 +29,21 @@ and artificial intelligence security.
 - [ ] CompTIA A+ knowledge
 - [ ] CompTIA Network+ knowledge
 - [ ] Linux fundamentals
-- [ ] Windows fundamentals
+- [ ] Windows fundamentals- [x] Hack The Box Intro To Academy
+- [ ] HTB Introduction To Information Security
+- [ ] HTB Network Foundations
+- [ ] HTB Introduction To Networking
+- [ ] HTB Linux Fundamentals
+- [ ] HTB Introduction To Bash Scripting
+- [ ] Git and GitHub fundamentals
 
 ### Practical Projects
 - [ ] SHA-256 file integrity verification
 - [ ] Home network architecture diagram
 - [ ] Linux virtual machine deployment
 - [ ] Network traffic analysis with Wireshark
+- [ ] LAB-001 Virtual Lab Deployment
+- [ ] LAB-002 Linux System Administration
 
 ---
 
@@ -51,6 +59,12 @@ and artificial intelligence security.
 - [ ] Risk management
 - [ ] Network security
 - [ ] Security controls
+- [ ] HTB Junior Cybersecurity Analyst learning path
+- [ ] TryHackMe Junior Penetration Tester
+  (supplementary offensive security training)
+- [ ] Windows security fundamentals
+- [ ] Linux security fundamentals
+- [ ] Security logging fundamentals
 
 ### Certification
 - [ ] CompTIA Security+
@@ -75,9 +89,19 @@ and artificial intelligence security.
 - [ ] Incident response
 - [ ] MITRE ATT&CK
 - [ ] Security log analysis
+- [ ] HTB defensive security modules
+- [ ] Centralized security monitoring
+- [ ] Windows Event Viewer
+- [ ] Sysmon
+- [ ] Wazuh SIEM
+- [ ] Detection engineering fundamentals
 
 ### Certification
 - [ ] TryHackMe SAL1
+- [ ] ### Additional Certification Options
+
+- [ ] Hack The Box CJCA (optional)
+- [ ] Hack The Box CDSA (future specialization)
 
 ### Practical Projects
 - [ ] Home SOC lab
@@ -111,6 +135,10 @@ and artificial intelligence security.
 - [ ] Git and GitHub
 - [ ] Virtualization
 - [ ] Docker
+- [ ] Infrastructure security automation
+- [ ] Detection engineering
+- [ ] Secure network architecture
+- [ ] Container security
 
 ### Optional Certifications
 - [ ] Cisco CCNA
@@ -295,3 +323,23 @@ Learn. Practice. Test. Document. Demonstrate. Teach.
 This roadmap is a living document. Timelines and
 certification selections will be reviewed as skills,
 professional experience, and industry requirements evolve.
+
+
+
+---
+
+## Supporting Roadmap Documents
+
+- [Learning Roadmap Overview](./README.md)
+- [Technical Skills Matrix](./skills-matrix.md)
+- [Study Schedule](./study-schedule.md)
+- [Independent Project Roadmap](./project-roadmap.md)
+- [Certifications](../02-certifications/README.md)
+- [TryHackMe Training](../03-training-platforms/tryhackme/README.md)
+- [Hack The Box Training](../03-training-platforms/hack-the-box/README.md)
+- [Learning Journal](../04-learning-journal/README.md)
+- [Independent Home Lab](../05-home-lab/README.md)
+
+Last reviewed: December 12, 2026
+
+[Return to Main Portfolio](../README.md)
