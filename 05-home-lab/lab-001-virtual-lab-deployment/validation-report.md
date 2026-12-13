@@ -622,12 +622,13 @@ yet been completed or verified.
 
 ---
 
+
 ## 17. Validation Results Summary
 
 | Result Classification | Count |
 | --- | --- |
-| Pass | 56 |
-| Assessed | 8 |
+| Pass | 57 |
+| Assessed | 7 |
 | Fail | 0 |
 | Deferred | 11 |
 | Blocked | 0 |
@@ -638,8 +639,8 @@ yet been completed or verified.
 | Metric | Result |
 | --- | --- |
 | Executed Tests and Assessments | 64 |
-| Functional Tests Passed | 56 |
-| Configuration Assessments Completed | 8 |
+| Validation Objectives Passed | 57 |
+| Configuration Assessments Completed | 7 |
 | Recorded Unresolved Functional Failures | 0 |
 | Deferred Tests | 11 |
 
@@ -648,8 +649,8 @@ yet been completed or verified.
 ```mermaid
 pie showData
     title LAB-001 Validation Results
-    "Passed" : 56
-    "Assessed" : 8
+    "Passed" : 57
+    "Assessed" : 7
     "Deferred" : 11
 ```
 
