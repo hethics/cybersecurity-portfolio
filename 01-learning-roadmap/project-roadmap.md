@@ -11,7 +11,8 @@ authorized environments.
 
 | ID | Project | Difficulty | Status |
 | --- | --- | --- | --- |
-| LAB-001 | Virtual Lab Deployment | Beginner | Planned |
+
+| LAB-001 | [Virtual Lab Deployment](../05-home-lab/lab-001-virtual-lab-deployment/README.md) | Beginner | Documented |
 | LAB-002 | Linux System Administration | Beginner | Planned |
 | LAB-003 | Data Integrity and Cryptography | Beginner | Planned |
 | LAB-004 | Network Traffic Analysis | Beginner | Planned |
@@ -64,6 +65,6 @@ will not be published.
 
 ---
 
-Last updated: December 12, 2026
+Last updated: December 13, 2026
 
 [Return to Learning Roadmap](./README.md)
