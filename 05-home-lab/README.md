@@ -26,7 +26,7 @@ investigation and infrastructure engineering.
 - Recovery snapshot created.
 - Local virtual machine backup created and verified.
 - LAB-001 implementation, testing and documentation completed.
-- LAB-001 published and independently verified against local SHA-256 checksums. documentation in progress.
+- LAB-001 published and independently verified against local SHA-256 checksums.
 
 ## Host Hardware
 
@@ -153,7 +153,7 @@ evaluated during the initial laboratory deployment.
 | Security Control | Initial Assessment |
 | --- | --- |
 | Installation Media Integrity | SHA-256 comparison passed |
-| Package Updates | 45 available upgrades before maintenance; 0 remaining at verification upgraded |
+| Package Updates | 45 available upgrades before maintenance; 0 remaining at verification. |
 | Remaining APT Updates | None at validation |
 | Package Database | No problems reported |
 | Failed System Services | None reported |
@@ -256,7 +256,7 @@ future exercise.
 
 | ID | Project | Status |
 | --- | --- | --- |
-| LAB-001 | [Virtual Lab Deployment](./lab-001-virtual-lab-deployment/README.md) | Completed and Documented Complete |
+| LAB-001 | [Virtual Lab Deployment](./lab-001-virtual-lab-deployment/README.md) | Completed and Documented |
 | LAB-002 | Linux System Administration | Next |
 | LAB-003 | Data Integrity and Cryptography | Planned |
 | LAB-004 | Network Traffic Analysis | Planned |
