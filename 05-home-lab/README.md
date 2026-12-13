@@ -25,8 +25,8 @@ investigation and infrastructure engineering.
 - Initial security baseline documented.
 - Recovery snapshot created.
 - Local virtual machine backup created and verified.
-- LAB-001 technical implementation completed.
-- Portfolio documentation in progress.
+- LAB-001 implementation, testing and documentation completed.
+- LAB-001 published and independently verified against local SHA-256 checksums. documentation in progress.
 
 ## Host Hardware
 
@@ -153,7 +153,7 @@ evaluated during the initial laboratory deployment.
 | Security Control | Initial Assessment |
 | --- | --- |
 | Installation Media Integrity | SHA-256 comparison passed |
-| Package Updates | 45 packages upgraded |
+| Package Updates | 45 available upgrades before maintenance; 0 remaining at verification upgraded |
 | Remaining APT Updates | None at validation |
 | Package Database | No problems reported |
 | Failed System Services | None reported |
@@ -256,7 +256,7 @@ future exercise.
 
 | ID | Project | Status |
 | --- | --- | --- |
-| LAB-001 | [Virtual Lab Deployment](./lab-001-virtual-lab-deployment/README.md) | Implementation Complete |
+| LAB-001 | [Virtual Lab Deployment](./lab-001-virtual-lab-deployment/README.md) | Completed and Documented Complete |
 | LAB-002 | Linux System Administration | Next |
 | LAB-003 | Data Integrity and Cryptography | Planned |
 | LAB-004 | Network Traffic Analysis | Planned |
@@ -268,6 +268,28 @@ future exercise.
 | LAB-010 | SOC Incident Investigation | Planned |
 | LAB-011 | Digital Forensics | Planned |
 | LAB-012 | Mini Enterprise SOC Capstone | Planned |
+
+## Completed Project Highlights
+
+### LAB-001 — Virtual Lab Deployment
+
+Completed: December 13, 2026
+
+- Operational Ubuntu ARM64 virtual infrastructure.
+- Validated networking, storage and SSH administration.
+- Initial security baseline and improvement register.
+- Recovery snapshot and verified local backup copy.
+- 20 sanitized technical screenshots.
+- 8 reconstructed technical evidence summaries.
+- 28 evidence files verified using SHA-256.
+- All 31 expected publication files independently
+  downloaded and verified against local copies.
+
+[View Complete Project](./lab-001-virtual-lab-deployment/README.md)
+
+[Technical Evidence Index](./lab-001-virtual-lab-deployment/evidence-index.md)
+
+[SHA-256 Integrity Manifest](./lab-001-virtual-lab-deployment/SHA256SUMS)
 
 ## Demonstrated Technical Competencies
 
@@ -339,7 +361,7 @@ future exercise.
 
 ---
 
-Last updated: December 12, 2026
+Last updated: December 13, 2026
 
 [Independent Project Roadmap](../01-learning-roadmap/project-roadmap.md)
 
