@@ -672,7 +672,7 @@ documented validation objectives rather than
 | Requirement ID | Acceptance Requirement | Result |
 | --- | --- | --- |
 | REQ-001 | Compatible virtual infrastructure | Satisfied |
-| REQ-002 | VAL-006, VAL-007, VAL-011, VAL-012 |
+| REQ-002 | Functional Ubuntu Server installation | Satisfied |
 | REQ-003 | Allocated resources recognized | Satisfied |
 | REQ-004 | Operational storage configuration | Satisfied |
 | REQ-005 | Functional network connectivity | Satisfied |
@@ -689,7 +689,7 @@ documented validation objectives rather than
 | Requirement | Supporting Test IDs |
 | --- | --- |
 | REQ-001 | VAL-001 to VAL-005 |
-| REQ-002 | VAL-006, VAL-007, VAL-011 |
+| REQ-002 | VAL-006, VAL-007, VAL-011, VAL-012 |
 | REQ-003 | VAL-008 to VAL-010 |
 | REQ-004 | VAL-013 to VAL-017 |
 | REQ-005 | VAL-018 to VAL-024 |
