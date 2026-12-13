@@ -672,7 +672,7 @@ documented validation objectives rather than
 | Requirement ID | Acceptance Requirement | Result |
 | --- | --- | --- |
 | REQ-001 | Compatible virtual infrastructure | Satisfied |
-| REQ-002 | Functional Ubuntu Server installation | Satisfied |
+| REQ-002 | VAL-006, VAL-007, VAL-011, VAL-012 |
 | REQ-003 | Allocated resources recognized | Satisfied |
 | REQ-004 | Operational storage configuration | Satisfied |
 | REQ-005 | Functional network connectivity | Satisfied |
