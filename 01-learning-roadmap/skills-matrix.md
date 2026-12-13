@@ -1,57 +1,147 @@
+
 # Technical Skills Matrix
 
 ## Objective
 
-Track the development and validation of technical
-competencies across information technology,
-cybersecurity, infrastructure and security engineering.
+Track the development and validation of technical competencies across information technology, cybersecurity, infrastructure, and security engineering.
+
+Assessments are based on documented training, practical exercises, and verified project results.
+
+---
 
 ## Proficiency Levels
 
 | Level | Definition |
-| --- | --- |
+|---|---|
 | 0 | Not started |
 | 1 | Introductory knowledge |
 | 2 | Guided practical experience |
 | 3 | Independent practical experience |
 | 4 | Advanced implementation and troubleshooting |
 | 5 | Professional expertise |
+| — | Assessment pending |
 
-## Current Skills Assessment
+---
+
+## Cybersecurity Fundamentals
 
 | Technical Skill | Level | Status |
-| --- | ---: | --- |
+|---|---:|---|
 | Cybersecurity fundamentals | 1 | Developing |
 | Offensive security | 1 | Developing |
-| Defensive security | 1 | Developing |
+| Defensive security | 2 | Guided practical |
 | Security operations | 1 | Developing |
-| Technical research | 1 | Developing |
-| Operating system fundamentals | 1 | Developing |
-| Linux fundamentals | 1 | Developing |
+| Technical research | 2 | Guided practical |
+| Cryptography and hashing | 2 | Guided practical |
+| Vulnerability assessment | — | Assessment pending |
+| System hardening | 1 | Baseline assessment performed |
+
+---
+
+## Operating Systems and Infrastructure
+
+| Technical Skill | Level | Status |
+|---|---:|---|
+| Computer hardware | 1 | Specifications reviewed |
+| Operating system fundamentals | 2 | Guided practical |
+| Linux fundamentals | 2 | Guided practical |
 | Windows fundamentals | 1 | Developing |
-| Computer hardware | — | Assessment pending |
-| Networking | — | Assessment pending |
-| Cryptography | — | Assessment pending |
-| Virtualization | — | Assessment pending |
-| Bash scripting | — | Assessment pending |
+| Virtualization | 2 | Guided practical |
+| Linux package management | 2 | Guided practical |
+| Linux service administration | 2 | Guided practical |
+| LVM and storage management | 2 | Guided validation |
+| Backup and recovery preparation | 2 | Guided practical |
+
+---
+
+## Networking and Access Management
+
+| Technical Skill | Level | Status |
+|---|---:|---|
+| Networking | 2 | Guided practical |
+| TCP/IP fundamentals | 2 | Guided practical |
+| DHCP and DNS | 2 | Guided practical |
+| SSH administration | 2 | Guided practical |
+| Identity and access management | 1 | Local account fundamentals |
+| Firewall assessment | 2 | Guided assessment |
+| Network traffic analysis | — | Assessment pending |
+
+---
+
+## Scripting and Automation
+
+| Technical Skill | Level | Status |
+|---|---:|---|
+| Bash scripting | 2 | Guided practical |
+| Zsh scripting | 2 | Guided practical |
+| Perl scripting | 2 | Guided practical |
+| JavaScript automation | 2 | Guided practical |
 | PowerShell | — | Assessment pending |
 | Python | — | Assessment pending |
-| Network traffic analysis | — | Assessment pending |
-| Identity and access management | — | Assessment pending |
-| System hardening | — | Assessment pending |
-| Vulnerability assessment | — | Assessment pending |
+| Markdown documentation | 2 | Guided practical |
+| GitHub portfolio management | 2 | Guided practical |
+
+---
+
+## Security Operations and Evidence Handling
+
+| Technical Skill | Level | Status |
+|---|---:|---|
+| Security log analysis | 2 | Guided authentication log review |
+| Technical evidence handling | 2 | Guided practical |
+| Data redaction and sanitization | 2 | Guided practical |
+| Image metadata analysis | 2 | Guided practical |
+| SHA-256 integrity verification | 2 | Guided practical |
+| Digital forensics | — | Formal assessment pending |
 | SIEM | — | Assessment pending |
 | Threat intelligence | — | Assessment pending |
 | Incident response | — | Assessment pending |
-| Digital forensics | — | Assessment pending |
+
+---
+
+## Cloud and Security Engineering
+
+| Technical Skill | Level | Status |
+|---|---:|---|
 | Cloud infrastructure | — | Assessment pending |
 | Cloud security | — | Assessment pending |
 | DevSecOps | — | Assessment pending |
 | AI security | — | Assessment pending |
 
-## Skills Validation
+---
 
-Technical competencies will be validated through:
+## Project-Based Skills Validation
+
+### LAB-001 — Virtual Lab Deployment
+
+Completed: December 13, 2026
+
+| Competency | Practical Evidence |
+|---|---|
+| Virtualization | UTM and QEMU ARM64 deployment |
+| Linux administration | Ubuntu Server installation and maintenance |
+| Storage | LVM and filesystem validation |
+| Networking | DHCP, DNS, routing, and connectivity testing |
+| Remote administration | SSH authentication and host identity verification |
+| Security assessment | AppArmor, firewall, services, and SSH configuration |
+| Log analysis | Authentication and login history review |
+| Cryptography | SHA-256 checksum verification |
+| Evidence handling | Redaction, metadata removal, and image verification |
+| Automation | Shell, Perl, and JavaScript script execution |
+| Recovery preparation | Snapshot creation and backup content comparison |
+| Documentation | Published technical report and evidence index |
+
+### Verified Project Resources
+
+- [LAB-001 Technical Report](../05-home-lab/lab-001-virtual-lab-deployment/README.md)
+- [Technical Evidence Index](../05-home-lab/lab-001-virtual-lab-deployment/evidence-index.md)
+- [SHA-256 Integrity Manifest](../05-home-lab/lab-001-virtual-lab-deployment/SHA256SUMS)
+
+---
+
+## Assessment Standards
+
+Technical competencies are validated through:
 
 - Completed education and training
 - Guided practical exercises
@@ -61,16 +151,33 @@ Technical competencies will be validated through:
 - Troubleshooting and problem resolution
 - Professional certifications
 
-This initial assessment reflects documented cybersecurity
-training. It is not a comprehensive assessment of
-previous professional IT experience.
+Guided implementation does not automatically establish independent proficiency.
 
-Independent proficiency will be recorded following
-successful independent implementation and testing.
+Level 3 requires successful implementation and troubleshooting without substantial step-by-step assistance.
+
+The assessment reflects documented cybersecurity development rather than a comprehensive evaluation of previous professional IT experience.
 
 ---
 
-Last updated: December 12, 2026
+## Next Assessment Objectives
+
+LAB-002 — Linux System Administration
+
+- Filesystem navigation
+- Users and groups
+- File permissions and ownership
+- Process management
+- Storage administration
+- System services
+- Scheduled tasks
+- Shell scripting
+- Independent troubleshooting
+
+---
+
+**Maintained by:** hethics
+
+**Last updated:** December 13, 2026
 
 [Return to Learning Roadmap](./README.md)
 
