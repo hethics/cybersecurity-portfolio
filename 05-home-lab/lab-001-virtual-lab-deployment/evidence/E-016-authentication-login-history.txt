@@ -1,0 +1,33 @@
+EVIDENCE ID: E-016
+TITLE: Authentication and Login History
+DATE: 2026-12-12
+SYSTEM: LAB-UBUNTU-01
+TYPE: Reconstructed technical evidence summary
+
+COMMANDS:
+sudo journalctl -u ssh.service -n 50 --no-pager
+last -a
+
+OBSERVED AUTHENTICATION EVENTS:
+2026-12-12 23:04:33 UTC
+Successful password authentication
+Account: labadmin
+Source: 192.168.64.1
+Source port: 49154
+
+2026-12-12 23:18:08 UTC
+Successful password authentication
+Account: labadmin
+Source: 192.168.64.1
+Source port: 49155
+
+PAM session establishment was observed.
+Login and reboot history was reviewed.
+Both successful SSH logins corresponded to
+expected lab administration activity.
+
+RESULT: VALIDATION COMPLETED
+
+LIMITATION:
+This assessment covers the reviewed events only.
+It is not a complete forensic authentication audit.

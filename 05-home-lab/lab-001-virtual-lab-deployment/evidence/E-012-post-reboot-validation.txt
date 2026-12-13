@@ -1,0 +1,29 @@
+EVIDENCE ID: E-012
+TITLE: Post-Reboot System Validation
+DATE: 2026-12-12
+SYSTEM: LAB-UBUNTU-01
+TYPE: Reconstructed technical evidence summary
+
+OPERATING SYSTEM:
+Ubuntu Server 24.04.5 LTS
+Architecture: ARM64 / aarch64
+Kernel: 6.8.0-155-generic
+
+VALIDATION:
+System reboot: Successful
+SSH reconnection: Successful
+Failed systemd units: 0
+Available updates at verification: 0
+
+APPARMOR:
+Security module: Loaded
+Profiles: 117
+Enforce mode: 23
+Complain mode: 4
+Unconfined mode: 90
+
+PACKAGE INTEGRITY:
+dpkg audit: No issues reported
+APT dependency check: Completed without errors
+
+RESULT: PASS

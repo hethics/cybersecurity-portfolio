@@ -1,0 +1,44 @@
+EVIDENCE ID: E-015
+TITLE: User Identity and SSH Configuration
+DATE: 2026-12-12
+SYSTEM: LAB-UBUNTU-01
+TYPE: Reconstructed technical evidence summary
+
+COMMANDS:
+id
+getent group sudo
+sudo sshd -T
+
+ACCOUNT:
+Username: labadmin
+UID: 1000
+GID: 1000
+Administrative access: sudo
+Regular user accounts identified: 1
+
+EFFECTIVE SSH CONFIGURATION:
+port 22
+usepam yes
+maxauthtries 6
+maxsessions 10
+permitrootlogin without-password
+pubkeyauthentication yes
+passwordauthentication yes
+kbdinteractiveauthentication no
+permitemptypasswords no
+x11forwarding yes
+allowtcpforwarding yes
+loglevel INFO
+
+SECURITY OBSERVATIONS:
+Password authentication remains enabled.
+Configuration permits root public-key authentication.
+Actual root authentication capability was not tested.
+X11 forwarding remains enabled.
+TCP forwarding remains enabled.
+
+REMEDIATION:
+Review authentication, forwarding and root login
+policies during LAB-005 Linux Server Hardening.
+
+RESULT: BASELINE ASSESSMENT COMPLETED

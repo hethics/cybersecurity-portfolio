@@ -1,0 +1,36 @@
+EVIDENCE ID: E-014
+TITLE: Running System Service Inventory
+DATE: 2026-12-12
+SYSTEM: LAB-UBUNTU-01
+TYPE: Reconstructed technical evidence summary
+
+COMMAND:
+systemctl list-units --type=service --state=running
+
+OBSERVED RUNNING SERVICES:
+cron
+dbus
+getty@tty1
+ModemManager
+multipathd
+polkit
+rsyslog
+serial-getty
+ssh
+systemd-journald
+systemd-logind
+systemd-networkd
+systemd-resolved
+systemd-timesyncd
+systemd-udevd
+udisks2
+unattended-upgrades
+user@1000
+
+TOTAL OBSERVED: 18
+
+PURPOSE:
+Establish a baseline of active operating system
+services for subsequent attack surface analysis.
+
+RESULT: INVENTORY COMPLETED

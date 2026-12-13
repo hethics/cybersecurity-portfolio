@@ -1,0 +1,26 @@
+EVIDENCE ID: E-020
+TITLE: Virtual Machine Backup Content Comparison
+DATE: 2026-12-12
+SYSTEM: LAB-UBUNTU-01
+TYPE: Reconstructed technical evidence summary
+
+BACKUP:
+LAB-UBUNTU-01-BASELINE-2026-12-12.utm
+
+METHOD:
+Recursive directory and file content comparison.
+
+COMMAND:
+diff -qr "$HOME/Library/Containers/com.utmapp.UTM/Data/Documents/LAB-UBUNTU-01.utm" "$HOME/Cybersecurity-Lab/Backups/LAB-UBUNTU-01-BASELINE-2026-12-12.utm"
+
+OBSERVED RESULT:
+Verification exit code: 0
+No content differences reported.
+Virtual machine was stopped during backup.
+
+RESULT: PASS
+
+LIMITATIONS:
+Backup resides on the same physical Mac.
+Independent external backup not established.
+Backup restoration was not tested.

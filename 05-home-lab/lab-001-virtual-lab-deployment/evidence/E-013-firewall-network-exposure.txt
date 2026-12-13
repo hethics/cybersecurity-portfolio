@@ -1,0 +1,34 @@
+EVIDENCE ID: E-013
+TITLE: Firewall and Network Exposure Assessment
+DATE: 2026-12-12
+SYSTEM: LAB-UBUNTU-01
+TYPE: Reconstructed technical evidence summary
+
+COMMANDS:
+sudo ufw status verbose
+sudo nft list ruleset
+sudo ss -tulnp
+
+NETWORK:
+Guest IPv4: 192.168.64.2/24
+Default gateway: 192.168.64.1
+Network mode: UTM Shared Network
+
+FINDINGS:
+UFW status: Inactive
+nftables ruleset: No rules reported
+TCP port 22: SSH listener
+TCP/UDP port 53: Loopback DNS resolver
+UDP ports 68 and 546: DHCP client functions
+
+SECURITY OBSERVATIONS:
+Host firewall configuration requires improvement.
+SSH listens on all guest network interfaces.
+
+Assessment does not establish public internet exposure.
+
+REMEDIATION:
+Address firewall configuration and SSH exposure
+during LAB-005 Linux Server Hardening.
+
+RESULT: BASELINE ASSESSMENT COMPLETED
