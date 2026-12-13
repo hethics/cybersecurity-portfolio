@@ -1,17 +1,40 @@
+
 # Independent Cybersecurity Project Roadmap
 
 ## Objective
 
-Develop practical cybersecurity, infrastructure
-and security engineering experience through
-independent technical projects performed in
-authorized environments.
+Develop practical cybersecurity, infrastructure, and security engineering experience through independent technical projects performed in authorized environments.
+
+---
+
+## Project Progress
+
+![Overall Progress](https://img.shields.io/badge/Progress-8.3%25-blue)
+![Documented](https://img.shields.io/badge/Documented-1%2F12-success)
+![Planned](https://img.shields.io/badge/Planned-11-lightgrey)
+
+| Metric | Progress |
+|---|---:|
+| Total Projects | 12 |
+| Completed and Documented | 1 |
+| In Progress | 0 |
+| Planned | 11 |
+| Overall Completion | 8.3% |
+
+### Progress by Difficulty
+
+| Difficulty | Total Projects | Completed |
+|---|---:|---:|
+| Beginner | 6 | 1 |
+| Intermediate | 5 | 0 |
+| Advanced | 1 | 0 |
+
+---
 
 ## Project Register
 
 | ID | Project | Difficulty | Status |
-| --- | --- | --- | --- |
-
+|---|---|---|---|
 | LAB-001 | [Virtual Lab Deployment](../05-home-lab/lab-001-virtual-lab-deployment/README.md) | Beginner | Documented |
 | LAB-002 | Linux System Administration | Beginner | Planned |
 | LAB-003 | Data Integrity and Cryptography | Beginner | Planned |
@@ -25,13 +48,76 @@ authorized environments.
 | LAB-011 | Digital Forensics and File Analysis | Intermediate | Planned |
 | LAB-012 | Mini Enterprise SOC Capstone | Advanced | Planned |
 
+---
+
+## Completed Projects
+
+### LAB-001 — Virtual Lab Deployment
+
+**Status:** Completed, documented, published, and verified.
+
+**Completion Date:** December 13, 2026
+
+Technical competencies demonstrated:
+
+- Virtual infrastructure deployment
+- Linux administration
+- Network configuration and troubleshooting
+- SSH remote administration
+- Security baseline assessment
+- Backup and recovery preparation
+- Technical evidence sanitization
+- SHA-256 integrity verification
+
+Project deliverables:
+
+- 20 sanitized screenshots
+- 8 technical evidence summaries
+- 28 SHA-256-verified evidence files
+- 31 expected publication files verified
+
+### Project Resources
+
+- [Complete Technical Report](../05-home-lab/lab-001-virtual-lab-deployment/README.md)
+- [Technical Evidence Index](../05-home-lab/lab-001-virtual-lab-deployment/evidence-index.md)
+- [SHA-256 Integrity Manifest](../05-home-lab/lab-001-virtual-lab-deployment/SHA256SUMS)
+
+---
+
+## Next Project
+
+### LAB-002 — Linux System Administration
+
+**Status:** Planned
+
+**Difficulty:** Beginner
+
+Planned technical objectives:
+
+- Linux filesystem navigation
+- User and group administration
+- File ownership and permissions
+- Process management
+- Package management
+- Storage and LVM administration
+- System services
+- Scheduled tasks
+- Shell scripting and automation
+- System monitoring and troubleshooting
+
+---
+
 ## Project Status Definitions
 
-- Planned: Project scope established.
-- In Progress: Implementation has started.
-- Testing: Implementation is undergoing validation.
-- Completed: Implementation and testing are finished.
-- Documented: Final technical documentation published.
+| Status | Definition |
+|---|---|
+| Planned | Project scope established. |
+| In Progress | Technical implementation has started. |
+| Testing | Implementation is undergoing validation. |
+| Completed | Implementation and testing are finished. |
+| Documented | Final technical documentation has been published. |
+
+---
 
 ## Project Documentation Requirements
 
@@ -49,22 +135,41 @@ Each project will include:
 10. Lessons learned
 11. Technical references
 
-## Security Standards
+Where applicable, projects will also include:
 
-All security testing will be conducted within
-authorized training or independently controlled
-environments.
-
-Credentials, sensitive information, restricted
-training materials and examination content
-will not be published.
-
-## Project Documentation
-
-[Independent Home Lab](../05-home-lab/README.md)
+- Sanitized technical screenshots
+- Command-line evidence
+- Configuration examples
+- Security findings and remediation plans
+- Cryptographic integrity manifests
+- Evidence indexes
+- Documented limitations
 
 ---
 
-Last updated: December 13, 2026
+## Security Standards
 
-[Return to Learning Roadmap](./README.md)
+All security testing will be conducted within authorized training or independently controlled environments.
+
+Credentials, sensitive information, restricted training materials, and examination content will not be published.
+
+Technical documentation will distinguish verified results, observations, assumptions, and limitations.
+
+---
+
+## Portfolio Navigation
+
+- [Main Portfolio](../README.md)
+- [Learning Roadmap](./README.md)
+- [Career Roadmap](./career-roadmap.md)
+- [Technical Skills Matrix](./skills-matrix.md)
+- [Study Schedule](./study-schedule.md)
+- [Independent Home Lab](../05-home-lab/README.md)
+- [Certifications and Credentials](../02-certifications/README.md)
+- [Learning Journal](../04-learning-journal/README.md)
+
+---
+
+**Maintained by:** hethics
+
+**Last updated:** December 13, 2026
