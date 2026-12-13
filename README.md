@@ -32,7 +32,6 @@ industry certifications and continuous learning.
 | Long-Term | Cloud Security Engineer |
 | Advanced | Cloud and AI Security Architect |
 
-## Completed Education
 
 ## Completed Education and Digital Credentials
 
@@ -115,28 +114,61 @@ journals and technical development records.
 - AI security certifications
 - CISSP and CCSP, subject to experience requirements
 
-## Independent Projects
 
-An independent cybersecurity home lab is currently
-in the planning stage.
+## Independent Cybersecurity Projects
+
+My independent cybersecurity home lab is operational,
+with an Ubuntu ARM64 virtual server supporting practical
+infrastructure, networking and defensive security exercises.
+
+### Featured Project
+
+**[LAB-001 — Virtual Lab Deployment](./05-home-lab/lab-001-virtual-lab-deployment/README.md)**
+
+Completed and published December 13, 2026.
+
+Demonstrated skills:
+
+- Virtual infrastructure deployment
+- Linux system administration
+- Network connectivity and troubleshooting
+- SSH remote administration
+- Security baseline assessment
+- Cryptographic integrity verification
+- Technical evidence sanitization
+- Backup and recovery preparation
+
+Project validation:
+
+- 20 sanitized screenshots
+- 8 technical evidence summaries
+- 28 SHA-256-verified evidence files
+- 31 expected publication files verified
+- Zero evidence integrity failures
+
+[View Technical Evidence](./05-home-lab/lab-001-virtual-lab-deployment/evidence-index.md)
+
+### Project Register
 
 | Project | Status |
-| --- | --- |
-| [LAB-001 Virtual Lab Deployment](./05-home-lab/lab-001-virtual-lab-deployment/README.md) | Planned |
-| LAB-002 Linux System Administration | Planned |
+|---|---|
+| [LAB-001 Virtual Lab Deployment](./05-home-lab/lab-001-virtual-lab-deployment/README.md) | Completed and Documented |
+| LAB-002 Linux System Administration | Next |
 | LAB-003 Data Integrity and Cryptography | Planned |
 | LAB-004 Network Traffic Analysis | Planned |
 | LAB-005 Linux Server Hardening | Planned |
 | LAB-006 Windows Endpoint Administration | Planned |
+| LAB-007 Network Discovery and Asset Inventory | Planned |
 | LAB-008 Security Log Analysis | Planned |
 | LAB-009 SIEM Deployment and Monitoring | Planned |
 | LAB-010 SOC Incident Investigation | Planned |
-
-Completed projects will include implementation
-documentation, tested configurations, technical
-findings, security considerations and lessons learned.
+| LAB-011 Digital Forensics and File Analysis | Planned |
+| LAB-012 Mini Enterprise SOC Capstone | Planned |
 
 [View Complete Project Roadmap](./01-learning-roadmap/project-roadmap.md)
+
+[Explore Independent Home Lab](./05-home-lab/README.md)
+
 
 ## Professional Standards
 
