@@ -139,6 +139,41 @@ Completed: December 13, 2026
 
 ---
 
+
+## LAB-002 — Interim Skills Validation
+
+Assessment date: December 28, 2026
+
+Based on practical exercises completed on December 13, 2026.
+
+| Technical Skill | Level | Practical Evidence |
+|---|---:|---|
+| Linux filesystem navigation | 3 | Independent navigation exercises |
+| Command identification | 3 | Built-in, alias and executable identification |
+| File manipulation | 2 | File creation, copying, moving and searching |
+| Text filtering and processing | 3 | Independent grep, awk, sort and uniq exercises |
+| Command pipelines | 3 | Independent synthetic log investigation |
+| Security log analysis | 2 | Simulated authentication investigation |
+| Secure file transfer | 2 | SCP evidence transfer |
+| SHA-256 integrity verification | 2 | Log backup and transferred evidence verification |
+| Technical evidence handling | 2 | Screenshot and text evidence preservation |
+
+### Assessment Limitations
+
+Level 3 assessments apply only to the specific bounded tasks demonstrated independently during LAB-002.
+
+These assessments do not establish advanced Linux administration, professional SOC experience or comprehensive incident response proficiency.
+
+Broader proficiency ratings will be reviewed after completion of the independent LAB-002 practical assessment.
+
+### Foundational Education Milestone
+
+TryHackMe Pre Security learning path completed on December 23, 2026.
+
+[View Education and Credentials](../02-certifications/README.md)
+
+---
+
 ## Assessment Standards
 
 Technical competencies are validated through:
@@ -177,7 +212,7 @@ LAB-002 — Linux System Administration
 
 **Maintained by:** hethics
 
-**Last updated:** December 13, 2026
+**Last updated:** December 28, 2026
 
 [Return to Learning Roadmap](./README.md)
 
