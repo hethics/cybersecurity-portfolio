@@ -17,9 +17,6 @@ professional development.
 
 ### Cisco — Introduction to Cybersecurity
 
-<a href="https://www.credly.com/badges/1304c105-5903-4fd5-97e2-3ea403cafb0f/public_url">
-  <img src="./introduction-to-cybersecurity.webp" width="180" alt="Cisco Introduction to Cybersecurity Badge">
-</a>
 
 | Credential Information | Details |
 | --- | --- |
@@ -29,6 +26,8 @@ professional development.
 | Credential Type | Digital Badge |
 | Verification Platform | Credly |
 | Status | Earned |
+
+**Credential verification:** Available upon request.
 
 ### Knowledge Areas
 
