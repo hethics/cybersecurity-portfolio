@@ -257,7 +257,7 @@ future exercise.
 | ID | Project | Status |
 | --- | --- | --- |
 | LAB-001 | [Virtual Lab Deployment](./lab-001-virtual-lab-deployment/README.md) | Completed and Documented |
-| LAB-002 | Linux System Administration | Next |
+| LAB-002 | Linux System Administration | In Progress — 30.8% |
 | LAB-003 | Data Integrity and Cryptography | Planned |
 | LAB-004 | Network Traffic Analysis | Planned |
 | LAB-005 | Linux Server Hardening | Planned |
@@ -290,6 +290,38 @@ Completed: December 13, 2026
 [Technical Evidence Index](./lab-001-virtual-lab-deployment/evidence-index.md)
 
 [SHA-256 Integrity Manifest](./lab-001-virtual-lab-deployment/SHA256SUMS)
+
+
+## Current Project
+
+### LAB-002 — Linux System Administration
+
+**Status:** In Progress
+
+**Technical Progress:** 4 of 13 modules completed (30.8%)
+
+![Progress](https://img.shields.io/badge/Progress-30.8%25-blue)
+
+| Completed Module | Status |
+|---|---|
+| Environment Preparation | Completed |
+| Linux Filesystem Hierarchy | Completed |
+| Command-Line Navigation | Completed |
+| File Manipulation and Searching | Completed |
+
+### Practical Evidence
+
+- Three technical screenshots reviewed.
+- Synthetic authentication log investigation completed.
+- Text-based technical evidence preserved.
+- SCP evidence transfer completed.
+- SHA-256 integrity verification passed.
+
+**Next Module:** Linux Users and Groups.
+
+Final documentation and evidence will be published after project completion.
+
+---
 
 ## Demonstrated Technical Competencies
 
