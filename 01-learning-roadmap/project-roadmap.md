@@ -17,8 +17,8 @@ Develop practical cybersecurity, infrastructure, and security engineering experi
 |---|---:|
 | Total Projects | 12 |
 | Completed and Documented | 1 |
-| In Progress | 0 |
-| Planned | 11 |
+| In Progress | 1 |
+| Planned | 10 |
 | Overall Completion | 8.3% |
 
 ### Progress by Difficulty
@@ -36,7 +36,7 @@ Develop practical cybersecurity, infrastructure, and security engineering experi
 | ID | Project | Difficulty | Status |
 |---|---|---|---|
 | LAB-001 | [Virtual Lab Deployment](../05-home-lab/lab-001-virtual-lab-deployment/README.md) | Beginner | Documented |
-| LAB-002 | Linux System Administration | Beginner | Planned |
+| LAB-002 | Linux System Administration | Beginner | In Progress |
 | LAB-003 | Data Integrity and Cryptography | Beginner | Planned |
 | LAB-004 | Network Traffic Analysis | Beginner | Planned |
 | LAB-005 | Linux Server Hardening | Beginner | Planned |
@@ -84,11 +84,15 @@ Project deliverables:
 
 ---
 
-## Next Project
+## Current Project
 
 ### LAB-002 — Linux System Administration
 
-**Status:** Planned
+**Status:** In Progress
+
+**Technical Progress:** 4 of 13 modules completed (30.8%)
+
+**Next Module:** Linux Users and Groups.
 
 **Difficulty:** Beginner
 
