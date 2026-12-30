@@ -11,6 +11,7 @@ professional development.
 | Provider | Course | Status |
 | --- | --- | --- |
 | Cisco Networking Academy | Introduction to Cybersecurity | Completed |
+| TryHackMe | Pre Security Learning Path | Completed |
 
 ## Earned Digital Credentials
 
@@ -39,6 +40,48 @@ professional development.
 - Cybersecurity career development
 
 [Verify Credential on Credly](https://www.credly.com/badges/1304c105-5903-4fd5-97e2-3ea403cafb0f/public_url)
+
+
+---
+
+## Earned Course Completion Certificates
+
+### TryHackMe — Pre Security
+
+![Status](https://img.shields.io/badge/Status-Completed-success)
+![Provider](https://img.shields.io/badge/Provider-TryHackMe-88cc14)
+![Training](https://img.shields.io/badge/Training-19h%2010m-blue)
+
+| Credential Information | Details |
+|---|---|
+| Learning Path | Pre Security |
+| Issuer | TryHackMe |
+| Credential Type | Certificate of Completion |
+| Completion Date | December 23, 2026 |
+| Course Duration | 19 hours 10 minutes |
+| Status | Completed |
+
+#### Foundational Knowledge Areas
+
+- Cybersecurity fundamentals
+- Computer and operating system fundamentals
+- Linux and Windows fundamentals
+- Networking fundamentals
+- Web technologies
+- Offensive and defensive security concepts
+
+#### Professional Development
+
+Completion of the Pre Security learning path establishes a foundation for further training in Cyber Security 101, security operations and defensive cybersecurity.
+
+The knowledge gained is reinforced through independent cybersecurity home lab exercises.
+
+**Credential distinction:** This is a learning-path completion certificate, not the separately assessed SEC0 professional certification.
+
+[View TryHackMe Training Progress](../03-training-platforms/tryhackme/README.md)
+
+---
+
 ## Primary Certification Objectives
 
 | Certification | Provider | Status |
@@ -75,6 +118,6 @@ completion and verification.
 
 ---
 
-Last updated: December 12, 2026
+Last updated: December 28, 2026
 
 [Return to Main Portfolio](../README.md)
