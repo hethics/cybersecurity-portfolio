@@ -37,9 +37,8 @@ professional development.
 - Security principles and practices
 - Organizational cybersecurity
 - Cybersecurity career development
-
-[Verify Credential on Credly](https://www.credly.com/badges/1304c105-5903-4fd5-97e2-3ea403cafb0f/public_url)
-
+  
+**Credential verification:** Available upon request.
 
 ---
 
