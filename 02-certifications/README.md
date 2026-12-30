@@ -38,7 +38,6 @@ professional development.
 - Organizational cybersecurity
 - Cybersecurity career development
   
-**Credential verification:** Available upon request.
 
 ---
 
