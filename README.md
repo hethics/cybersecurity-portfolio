@@ -43,6 +43,7 @@ industry certifications and continuous learning.
 | --- | --- | --- |
 | Cisco Networking Academy | [Introduction to Cybersecurity](https://www.credly.com/badges/1304c105-5903-4fd5-97e2-3ea403cafb0f/public_url) | Completed |
 | Hack The Box Academy | Intro To Academy | Completed |
+| TryHackMe | [Pre Security Learning Path](02-certifications/README.md) | Completed |
 
 [View All Education and Credentials](./02-certifications/README.md)
 
@@ -51,13 +52,18 @@ industry certifications and continuous learning.
 
 ### TryHackMe
 
-- Pre Security
-- Cyber Security 101
-- SOC Level 1
-- Junior Penetration Tester
+- Cyber Security 101 — 34%
+- SOC Level 1 — 3%
+- Jr Penetration Tester — Supplementary training
+- Red Teaming — Supplementary training
 
-Primary certification objective: Security Analyst
-Level 1 (SAL1).
+**Completed:** Pre Security — December 23, 2026
+
+**Platform achievement:** Top 10% global ranking and Platinum League as of December 28, 2026.
+
+Primary certification objective: Security Analyst Level 1 (SAL1).
+
+[View Detailed TryHackMe Progress](03-training-platforms/tryhackme/README.md)
 
 ### Hack The Box Academy
 
@@ -153,7 +159,7 @@ Project validation:
 | Project | Status |
 |---|---|
 | [LAB-001 Virtual Lab Deployment](./05-home-lab/lab-001-virtual-lab-deployment/README.md) | Completed and Documented |
-| LAB-002 Linux System Administration | Next |
+| LAB-002 Linux System Administration | In Progress — 30.8% |
 | LAB-003 Data Integrity and Cryptography | Planned |
 | LAB-004 Network Traffic Analysis | Planned |
 | LAB-005 Linux Server Hardening | Planned |
@@ -169,7 +175,18 @@ Project validation:
 
 [Explore Independent Home Lab](./05-home-lab/README.md)
 
+## Latest Development Milestones
 
+| Date | Milestone |
+|---|---|
+| December 28, 2026 | TryHackMe Top 10% ranking and Platinum League recorded |
+| December 23, 2026 | Completed TryHackMe Pre Security learning path |
+| December 13, 2026 | Completed LAB-002 Modules 00–03 |
+| December 13, 2026 | Published and verified LAB-001 |
+
+[View Latest Development Report](04-learning-journal/2026-12-28.md)
+
+---
 ## Professional Standards
 
 All security assessments are conducted in authorized
